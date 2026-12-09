@@ -1,5 +1,17 @@
 # Hackathon Intelligence Platform
 
+Data engineering project for discovering hackathons across authorized sources and building a searchable, normalized event catalog.
+
+**Engineering focus:** ingestion connectors, provenance, entity resolution, deduplication, persistent queues, PostgreSQL and search.
+
+**Status:** the original documentation records staging and test evidence, not production approval or universal source coverage. See the execution reports and roadmap for current limitations.
+
+The development checkpoints below are retained as an engineering record.
+
+---
+
+# Hackathon Intelligence Platform
+
 > **Iteração 32 (22/10/2026):** checkpoint mais recente. Pipeline com PostgreSQL real, migrações, fila persistente, normalização, deduplicação e busca validados no CI; frontend, Celery/Redis, recuperação e segurança testados. Em staging descartável, duas APIs públicas permitidas produziram 51 registros canônicos (50 Hack Club, 1 Agenda Tech Brasil); estes registros **não são de produção**. Testes Python locais: 531 aprovados. A dívida de tipagem do mypy está documentada em `docs/quality/mypy-existing-errors.json`, com controle de regressões no CI e acompanhamento na issue #2. **Código atualizado não implica aprovação para produção nem autorização de outras fontes.** Veja `docs/execution/ITERATION_32_2026-10-22.md`.
 
 
