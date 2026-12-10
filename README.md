@@ -8,6 +8,28 @@ Data engineering project for discovering hackathons across authorized sources an
 
 The development checkpoints below are retained as an engineering record.
 
+## Evidence-backed data pipeline
+
+```mermaid
+flowchart LR
+ A[Authorized connectors] --> B[Persistent ingestion queue]
+ B --> C[Normalization and entity resolution]
+ C --> D[Canonical event records in PostgreSQL]
+ D --> E[Search and catalog]
+```
+
+| Iteration 32, 22 October 2026 | Recorded evidence |
+| --- | --- |
+| Python local tests | 531 passed |
+| Canonical events in disposable staging | 51 |
+| Source composition | 50 Hack Club, 1 Agenda Tech Brasil |
+| Production approval | Not granted |
+
+The checkpoint is not a live test or a claim of global event coverage. The repository records typing debt and controls regressions; authorization and provenance apply to each source.
+
+[Iteration 32 report](docs/execution/ITERATION_32_2026-10-22.md) · [Typing baseline](docs/quality/mypy-existing-errors.json) · [Technical case study](https://pablo-marchina.github.io/case-studies.html#hackathon).
+
+
 ---
 
 # Hackathon Intelligence Platform
